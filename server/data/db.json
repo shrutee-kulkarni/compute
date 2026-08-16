@@ -1,0 +1,292 @@
+{
+    "users": [
+        {
+            "id": "u1",
+            "name": "Admin",
+            "email": "admin@djscompute.com",
+            "password": "admin123",
+            "role": "admin",
+            "domain": null
+        },
+        {
+            "id": "u2",
+            "name": "Aarav Sharma",
+            "email": "aarav@djscompute.com",
+            "password": "mentor123",
+            "role": "mentor",
+            "domain": "AIML"
+        },
+        {
+            "id": "u3",
+            "name": "Riya Mehta",
+            "email": "riya@djscompute.com",
+            "password": "mentor123",
+            "role": "mentor",
+            "domain": "Web Development"
+        },
+        {
+            "id": "u4",
+            "name": "Kabir Shah",
+            "email": "kabir@djscompute.com",
+            "password": "mentee123",
+            "role": "mentee",
+            "domain": "AIML"
+        },
+        {
+            "id": "u5",
+            "name": "Ananya Patel",
+            "email": "ananya@djscompute.com",
+            "password": "mentee123",
+            "role": "mentee",
+            "domain": "Web Development"
+        },
+        {
+            "id": "u6",
+            "name": "Ved Kulkarni",
+            "email": "ved@djscompute.com",
+            "password": "mentee123",
+            "role": "mentee",
+            "domain": "Creatives"
+        },
+        {
+            "id": "u7",
+            "name": "Ishaan Joshi",
+            "email": "ishaan@djscompute.com",
+            "password": "mentee123",
+            "role": "mentee",
+            "domain": "Publicity"
+        }
+    ],
+    "domains": [
+        "AIML",
+        "Web Development",
+        "Creatives",
+        "Events & Operations",
+        "Logistics",
+        "Publicity"
+    ],
+    "tasks": [
+        {
+            "id": "t1",
+            "title": "Build a Classification Model",
+            "domain": "AIML",
+            "description": "Build and document a machine learning classification model.",
+            "maxScore": 100,
+            "deadline": "2026-08-24",
+            "createdBy": "u2",
+            "rubric": {
+                "Code Quality": 25,
+                "Performance": 30,
+                "Documentation": 20,
+                "Creativity": 15,
+                "Presentation": 10
+            }
+        },
+        {
+            "id": "t2",
+            "title": "Responsive Landing Page",
+            "domain": "Web Development",
+            "description": "Create a responsive website based on a design brief.",
+            "maxScore": 100,
+            "deadline": "2026-08-26",
+            "createdBy": "u3",
+            "rubric": {
+                "Functionality": 40,
+                "Design": 25,
+                "Code Quality": 20,
+                "Documentation": 15
+            }
+        },
+        {
+            "id": "t3",
+            "title": "Hackathon Poster",
+            "domain": "Creatives",
+            "description": "Design a promotional poster for the upcoming committee hackathon.",
+            "maxScore": 100,
+            "deadline": "2026-08-23",
+            "createdBy": "u1",
+            "rubric": {
+                "Creativity": 40,
+                "Design": 30,
+                "Brief": 20,
+                "Presentation": 10
+            }
+        }
+    ],
+    "submissions": [
+        {
+            "id": "sub1",
+            "menteeId": "u4",
+            "taskId": "task1",
+            "score": 85,
+            "status": "reviewed",
+            "submittedAt": "2026-08-10"
+        },
+        {
+            "id": "sub2",
+            "menteeId": "u4",
+            "taskId": "task2",
+            "score": 92,
+            "status": "reviewed",
+            "submittedAt": "2026-08-12"
+        },
+        {
+            "id": "sub3",
+            "menteeId": "u5",
+            "taskId": "task1",
+            "score": 78,
+            "status": "reviewed",
+            "submittedAt": "2026-08-11"
+        },
+        {
+            "id": "sub4",
+            "menteeId": "u5",
+            "taskId": "task2",
+            "score": 88,
+            "status": "reviewed",
+            "submittedAt": "2026-08-13"
+        },
+        {
+            "id": "sub5",
+            "menteeId": "u6",
+            "taskId": "task1",
+            "score": 91,
+            "status": "reviewed",
+            "submittedAt": "2026-08-12"
+        },
+        {
+            "id": "sub6",
+            "menteeId": "u7",
+            "taskId": "task1",
+            "score": 72,
+            "status": "reviewed",
+            "submittedAt": "2026-08-14"
+        }
+    ],
+    "events": [
+        {
+            "id": "e1",
+            "name": "DJS Compute Hackathon 2026",
+            "date": "2026-08-24",
+            "location": "DJS Campus",
+            "progress": 68,
+            "budget": 25000,
+            "previousCost": 22000,
+            "remainingWork": [
+                "Finalize volunteer allocation",
+                "Print certificates",
+                "Confirm refreshments",
+                "Test projector setup"
+            ],
+            "status": "In Progress",
+            "tasks": [
+                {
+                    "name": "Confirm venue",
+                    "done": true
+                },
+                {
+                    "name": "Finalize speakers",
+                    "done": true
+                },
+                {
+                    "name": "Create registration form",
+                    "done": true
+                },
+                {
+                    "name": "Design social media poster",
+                    "done": true
+                },
+                {
+                    "name": "Print banners",
+                    "done": false
+                },
+                {
+                    "name": "Arrange refreshments",
+                    "done": false
+                },
+                {
+                    "name": "Technical setup",
+                    "done": false
+                },
+                {
+                    "name": "Registration desk",
+                    "done": false
+                }
+            ],
+            "materials": [
+                {
+                    "name": "Extension Boards",
+                    "required": 8,
+                    "available": 6
+                },
+                {
+                    "name": "Projectors",
+                    "required": 2,
+                    "available": 2
+                },
+                {
+                    "name": "Name Tags",
+                    "required": 150,
+                    "available": 150
+                },
+                {
+                    "name": "Markers",
+                    "required": 20,
+                    "available": 13
+                }
+            ],
+            "expenses": [
+                {
+                    "name": "Venue",
+                    "amount": 5000
+                },
+                {
+                    "name": "Printing",
+                    "amount": 2400
+                },
+                {
+                    "name": "Food",
+                    "amount": 6500
+                },
+                {
+                    "name": "Decorations",
+                    "amount": 1500
+                },
+                {
+                    "name": "Equipment",
+                    "amount": 2000
+                }
+            ]
+        }
+    ],
+    "leaderboardHistory": [
+        {
+            "date": "2026-08-01",
+            "scores": {
+                "u4": 420,
+                "u5": 390,
+                "u6": 350,
+                "u7": 310
+            }
+        },
+        {
+            "date": "2026-08-07",
+            "scores": {
+                "u4": 510,
+                "u5": 470,
+                "u6": 430,
+                "u7": 390
+            }
+        },
+        {
+            "date": "2026-08-14",
+            "scores": {
+                "u4": 680,
+                "u5": 610,
+                "u6": 570,
+                "u7": 520
+            }
+        }
+    ],
+    "activity": []
+}

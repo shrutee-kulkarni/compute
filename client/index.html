@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>DJS Compute</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+    <main class="login-page">
+
+        <section class="login-card">
+
+            <div class="brand">
+
+                <div class="brand-mark">
+                    D
+                </div>
+
+                <div>
+                    <h1>DJS Compute</h1>
+
+                    <p>
+                        Committee Hub
+                    </p>
+                </div>
+
+            </div>
+
+
+            content.innerHTML = `
+
+            <section class="section-card">
+
+                <div class="section-heading">
+
+                    <div>
+
+                        <p class="eyebrow">
+                            PERFORMANCE
+                        </p>
+
+                        <h2>
+                            Leaderboard
+                        </h2>
+
+                        <p class="muted">
+                            Current rankings across all mentees.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div id="leaderboardTable" class="leaderboard-table">
+                    Loading...
+                </div>
+
+            </section>
+
+
+            <section class="section-card">
+
+                <div class="section-heading">
+
+                    <div>
+
+                        <p class="eyebrow">
+                            SCORE HISTORY
+                        </p>
+
+                        <h2>
+                            Performance over time
+                        </h2>
+
+                    </div>
+
+                    <select id="historyDate">
+                        <option value="all">
+                            All dates
+                        </option>
+                    </select>
+
+                </div>
+
+
+                <div class="chart-container">
+
+                    <canvas id="leaderboardChart"></canvas>
+
+                </div>
+
+            </section>
+
+            `;
+
+            <p class="description">
+                Your central workspace for tasks,
+                projects, events and leaderboard
+                performance.
+            </p>
+
+
+            <form id="loginForm">
+
+                <label for="email">
+                    Email
+                </label>
+
+                <input type="email" id="email" placeholder="you@djscompute.com" required>
+
+
+                <label for="password">
+                    Password
+                </label>
+
+                <input type="password" id="password" placeholder="Enter your password" required>
+
+
+                <button type="submit" class="login-button">
+                    ENTER COMPUTE
+                    <span>→</span>
+                </button>
+
+                <p id="loginMessage" class="login-message"></p>
+
+            </form>
+
+            </div>
+
+
+            <div class="login-footer">
+
+                <span>
+                    DJS Compute
+                </span>
+
+                <span>
+                    •
+                </span>
+
+                <span>
+                    Build the future.
+                </span>
+
+            </div>
+
+        </section>
+
+
+        <section class="visual-panel">
+
+            <div class="grid"></div>
+
+            <div class="visual-content">
+
+                <p class="visual-label">
+                    COMPUTE / 2026
+                </p>
+
+                <h3>
+                    Where ideas<br>
+                    become <em>impact.</em>
+                </h3>
+
+                <div class="domains">
+
+                    <span>AIML</span>
+                    <span>WEB</span>
+                    <span>CREATIVES</span>
+                    <span>EVENTS</span>
+                    <span>LOGISTICS</span>
+                    <span>PUBLICITY</span>
+
+                </div>
+
+            </div>
+
+            <div class="orb orb-one"></div>
+            <div class="orb orb-two"></div>
+
+        </section>
+
+    </main>
+
+
+    <script src="app.js"></script>
+
+</body>
+
+</html>
